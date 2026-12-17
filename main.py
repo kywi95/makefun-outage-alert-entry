@@ -11,6 +11,7 @@ ENTRY = "The database eloped"
 
 assert len(ENTRY.split()) == 3, ENTRY.split()
 assert len(ENTRY) <= 40, len(ENTRY)
+assert ENTRY == ENTRY.strip() and "\n" not in ENTRY
 
 
 def main() -> None:
@@ -23,3 +24,4 @@ if __name__ == "__main__":
     main()
 # Three words, one vanished database, zero warning.
 # Short enough to read while panicking.
+# Revised: single-line guard added, entry text unchanged.
